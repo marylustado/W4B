@@ -202,6 +202,35 @@ button{font:inherit}
     .pricing-section{padding-block:55px}
 }
 
+.client-footer {
+    width: 100%;
+    background-color: #333333;
+    color: white;
+    padding: 30px 20px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;
+    gap: 15px;
+
+    text-align: center;
+}
+
+.client-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.client-footer .linkedin-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+
+    filter: brightness(0) invert(1);
+}
+
 /* for mobile */
 @media (min-width: 1000px) {
   .services-section { grid-template-columns: repeat(3,minmax(0,1fr)); }
