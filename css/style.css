@@ -251,3 +251,32 @@ button{font:inherit}
 .hero-card .app-store-button:hover {
     background-color: #D5D4F5;
 }
+
+
+/* CLIENT UPDATE: RESPONSIVE FOOTER */
+
+/* Tablet */
+@media (min-width: 768px) {
+
+    .client-footer {
+        grid-template-columns: 1fr auto;
+        justify-items: start;
+        padding: 30px 40px;
+        text-align: left;
+    }
+
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+
+    .client-footer {
+        padding: 35px 60px;
+    }
+
+    .client-footer .linkedin-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+}
